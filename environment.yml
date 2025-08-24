@@ -1,0 +1,12 @@
+name: luigi_example
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+    - luigi
+    - duckdb
+    - pandas
+    - numpy

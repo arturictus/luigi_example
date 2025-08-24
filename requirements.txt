@@ -1,0 +1,4 @@
+luigi
+duckdb
+pandas
+numpy
